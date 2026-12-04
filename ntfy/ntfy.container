@@ -25,7 +25,7 @@ Environment=NTFY_ATTACHMENT_FILE_SIZE_LIMIT=100M
 Environment=NTFY_ENABLE_LOGIN=true
 Environment=NTFY_REQUIRE_LOGIN=true
 Environment=NTFY_TEMPLATE_DIR=/var/lib/ntfy/templates
-Environment=NTFY_LOG_LEVEL=warn
+Environment=NTFY_LOG_LEVEL=error
 
 Volume=%h/podman/ntfy:/var/lib/ntfy
 
