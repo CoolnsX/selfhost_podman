@@ -5,7 +5,7 @@ Description=ESPHome Container
 Pod=homeassistant.pod
 ContainerName=esphome
 Image=ghcr.io/esphome/esphome
-Exec=dashboard /config --log-level warning
+Exec=dashboard /config --log-level error
 
 EnvironmentFile=./.env
 
