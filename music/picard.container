@@ -11,7 +11,7 @@ AutoUpdate=registry
 Environment=USER_ID=${PUID}
 Environment=GROUP_ID=${PGID}
 Environment=TZ=${TZ}
-#Environment=KEEP_APP_RUNNING=1
+Environment=KEEP_APP_RUNNING=1
 Environment=ENABLE_CJK_FONT=1
 Environment=DARK_MODE=1
 
@@ -25,4 +25,3 @@ TimeoutStartSec=300
 
 [Install]
 WantedBy=default.target
-

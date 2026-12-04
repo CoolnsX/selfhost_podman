@@ -9,6 +9,9 @@ Image=ghcr.io/linuxserver/jellyfin:latest
 # Enable auto-update container
 AutoUpdate=registry
 EnvironmentFile=./.env
+Environment=JELLYFIN_kestrel__socketPermissions=0770
+Environment=JELLYFIN_kestrel__socketPath=/config/socket/jellyfin.sock
+Environment=JELLYFIN_kestrel__socket=true
 
 Volume=%h/podman/starrs/jellyfin:/config
 Volume=${DATA}/media:/data

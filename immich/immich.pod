@@ -5,4 +5,4 @@ Description=Immich Pod
 PodName=immich
 #PublishPort=2283:2283
 Network=host
-Volume=%h/podman/immich/.socket:/tmp/immich
+#Volume=%h/podman/immich/.socket:/tmp/immich
