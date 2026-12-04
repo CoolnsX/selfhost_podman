@@ -3,7 +3,7 @@ Description=Forgejo Container
 
 [Container]
 ContainerName=forgejo
-Image=codeberg.org/forgejo/forgejo:16
+Image=codeberg.org/forgejo/forgejo:17
 
 # Enable auto-update container
 AutoUpdate=registry
