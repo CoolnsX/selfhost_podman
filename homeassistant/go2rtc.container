@@ -1,0 +1,21 @@
+[Unit]
+Description=Go2RTC Container
+
+[Container]
+Pod=homeassistant.pod
+ContainerName=go2rtc
+Image=ghcr.io/alexxit/go2rtc:latest
+
+# Enable auto-update container
+AutoUpdate=registry
+
+Volume=%h/podman/homeassistant/go2rtc:/config:ro
+Volume=/etc/localtime:/etc/localtime:ro
+
+[Service]
+Restart=always
+TimeoutStartSec=300
+
+[Install]
+WantedBy=default.target
+
